@@ -83,7 +83,7 @@ async function initializeData() {
       'GOYITA', 'SAUCILLO', 'SANTA ANITA', 'SAN JUDAS', 
       'ANEXO', 'GUERA', 'CHUNDE', 'JUANJO', 'ALAN', 
       'DIANA', 'PORVENIR', 'ESCUELA', 'FUENTE', 'CLIENTE', 
-      'PINTADA', 'ALI', 'EDIEL', 'LETTY', 
+      'ALI', 'EDIEL', 'LETTY', 
       'ROSTI', 'PONY','PATY', 
       'DON CHAVA', 'ESQUINA'
     ]
