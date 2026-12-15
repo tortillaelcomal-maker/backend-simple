@@ -170,7 +170,7 @@ app.post("/api/auth/login", async (req, res) => {
 
 // Get precios
 app.get("/api/registros/precios", auth, (req, res) => {
-  const precios = { kilos: 18, frijoles: 14, salsas: 13, totopos: 18, cambios: 0 }
+  const precios = { kilos: 20, frijoles: 16, salsas: 15, totopos: 20, cambios: 0 }
   res.json({ success: true, precios })
 })
 
