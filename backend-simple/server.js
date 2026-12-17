@@ -353,7 +353,7 @@ app.get("/api/registros/reporte-dia", auth, async (req, res) => {
       return res.json({ success: true, reporte: null })
     }
 
-    const PRECIOS = { kilos: 18, frijoles: 14, salsas: 13, totopos: 18, cambios: 0 }
+    const PRECIOS = { kilos: 20, frijoles: 16, salsas: 15, totopos: 20, cambios: 0 }
     
     const reporte = {
       fecha,
